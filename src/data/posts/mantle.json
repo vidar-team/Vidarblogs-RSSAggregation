@@ -6,6 +6,12 @@
   },
   "posts": [
     {
+      "title": "Some caveats when enforcing PQC-hybrid SSH",
+      "url": "https://csmantle.top/2026/12/05/some-caveats-when-enforcing-pqc-hybrid-ssh.html",
+      "date": "2026-12-05",
+      "summary": "In light of a very recent NSA advisory and an analysis by Filippo Valsorda, I’m rotating SSH keys and enforcing PQC-hybrid algorithms in SSH connections. It turns out not to be so straightforward. Key algorithm There are two versions of PQC-hybrid key algorithms available in OpenSSH: ssh-mldsa44-ed25519@openssh.com, ssh-mldsa44-ed25519-cert-v01@openssh.com: These are the experimental version shipped since OpenSSH 10.4. ssh-mldsa44-ed25519, ssh-mldsa44-ed25519-cert: These are the stable version shipped since OpenSSH 10.6. They deprecate the @openssh.com variants. These are not compatible. If you generate keys with ssh-keygen -t mldsa44-ed25519 on ssh(1) >=10.4 <10.6, they will not be recognized by sshd(8) >=10.6. Win32-OpenSSH This is the “recommended” Windows port of OpenSSH. Unfortunately"
+    },
+    {
       "title": "漫步钱塘，其三：下沙江滨",
       "url": "https://csmantle.top/2026/11/05/roaming-hangzhou-3-xiasha-riverside.html",
       "date": "2026-11-05",
