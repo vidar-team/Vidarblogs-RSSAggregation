@@ -6,6 +6,12 @@
   },
   "posts": [
     {
+      "title": "用Apple Watch 睡眠数据建一套可解释的健康分析模型",
+      "url": "https://www.intmian.com/archives/mhCQUiwJ",
+      "date": "2026-12-09",
+      "summary": "消费级可穿戴设备已经能稳定产出分期睡眠和夜间生理信号，但面向终端的各类睡眠指标，大多还停留在黑箱加权阶段：给出一个 0–100 的综合分，再附一个“精力”或“恢复度”，既没有明确的物理量纲，也解释不了今天为什么比昨天低了一截。 这背后其实是一个很标准的建模与工程问题：只基于 Apple Watch"
+    },
+    {
       "title": "香港服务器调用 OpenAI API 也许最佳实践",
       "url": "https://www.intmian.com/archives/vKI8j3h0",
       "date": "2026-11-25",
