@@ -24,6 +24,12 @@
       "summary": "1.re3 pyinstxtractor解包得到client.pyc： 看流量发现readme.txt, config.txt, flag.txt 和密文： Pylingual 反编译client.pyc: # Decompiled with PyLingual (https://pylingual.io) # Internal filename: 'client.py' # Bytecode version: 3.10.b1 (3439) # Source timestamp: 1970-01-01 00:00:00 UTC (0) import base64 import sys import os import json import socket import hashlib import crypt_core import builtins def _oe(_d, _k1, _k2, _rn): # ***<module>._oe: Failure: Compilation Error try: _b = base64.b85decode(_d.encode()) _r = [] for _i, _x in enumerate(_b): return ((_k1, _k2, _rn), _i, 3) or ((_k1, _k2, _rn), _i, 3) or ((_k1, _k2, _rn), _i, 3) or ((_k1, _k2, _rn), _i, 3) or ((_k1, _k2, _rn), _i, 3) or ((_k1, _k2, _rn), _i, 3) or ((_k1, _k2, _rn), _i, 3) or ((_k1, _k2, _rn), _i, 3) or ((_k1, _k2, _rn), _i, 3) or ((_k1, _k"
     },
     {
+      "title": "HGAME 2026 Re Marionette 出题笔记",
+      "url": "https://sh10rl.top/posts/hgame-2026-week2-marionette/",
+      "date": "2026-02-16",
+      "summary": "考点：自调试，控制流混淆，AES 题目说明 I walk, but do not choose the path. I stop, but do not choose the rest. I hold a secret, twelve times folded, Mixed with the echoes of my own past. Trace my steps, if you can. 题解 Tip 源码 : https://github.com/sh10rl/marionette 子进程埋入 int 3 驱动父进程工作，父进程调度子进程控制流。加密逻辑为输入差分 + AES-128-ECB-NoPadding-12Rounds ，全部加密逻辑在汇编层面被切成 blocks，blocks 分为三类： 有效 block：包含加密逻辑 无效不执行 block：包含 pxor / paddb / psubb / pslldq / psrldq 但是不会执行 无效会执行 block：如 lea r9, [r9]; xor r8d, r8d 等 每块最后都有： sub rsp, 8; int 3; ret; 每次子进程 int 3 通知到父进程，父进程改 ret_addr 实现控制流混淆。 ret_addr 由父进程维护，是一个魔改 tea 加密的表，选手需要逆向得到 tea 逻辑，大致分析出上述 block 的三种类型与大致执行顺序，得到 AES 逻辑（魔改成了12轮，可以说是 AES-128-ECB 的变种），写脚本解密即可。 基址固定 0x400000 ： main 逻辑很清楚，解析输入（16 bytes）， fork 出父子进程，子进程加密，最后校验： 点开 child 一看，大量 int 3 ，找规律，每一块最后都有三条一样的指令。 sub rsp, 8 int 3 "
+    },
+    {
       "title": "DASCTF 2025",
       "url": "https://sh10rl.top/posts/dasctf2025/",
       "date": "2025-12-08",
