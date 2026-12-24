@@ -6,6 +6,18 @@
   },
   "posts": [
     {
+      "title": "火星救援：拯救我的微软商店",
+      "url": "https://www.intmian.com/archives/iAiG24tV",
+      "date": "2026-12-24",
+      "summary": "火星救援：拯救我的微软商店 微软商店一直有个段子：不开梯子连不上，开了梯子也连不上，跟服务器架在火星上似的。 前阵子在 Windows 10 上，这两种情况让我同时碰上了。平时接有线网，只开系统代理、不开 TUN。开代理时商店连首页都刷不出来，关掉代理首页倒是能进，但应用更新全报错，下载进度一直卡在"
+    },
+    {
+      "title": "记一次查到汇编与 CPU 里的 LuaJIT 偶现故障",
+      "url": "https://www.intmian.com/archives/BuYCe15A",
+      "date": "2026-12-23",
+      "summary": "背景 前阵子在一台 Windows x64 机器上遇到一个奇怪的 LuaJIT 报错： attempt to call local 'tb' (a table value) 把 table 当函数调，本来是写 Lua 很常见的低级错误。但翻开报错那一行，写的明明是 for k, v in pair"
+    },
+    {
       "title": "用Apple Watch 睡眠数据建一套可解释的健康分析模型",
       "url": "https://www.intmian.com/archives/mhCQUiwJ",
       "date": "2026-12-09",

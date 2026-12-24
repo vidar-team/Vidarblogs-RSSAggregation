@@ -6,6 +6,12 @@
   },
   "posts": [
     {
+      "title": "Say no to Anthropic, leecher of human intelligence",
+      "url": "https://csmantle.top/2026/12/23/say-no-to-anthropic-leecher-of-human-intelligence.html",
+      "date": "2026-12-23",
+      "summary": "I’ve always kept a skeptical-optimistic attitude towards large language models and the applications built on them. Meanwhile, I have faith in human ingenuity and value it more than any tools – physical or digital, deterministic or probabilistic. LLMs are trained on humanity’s collective knowledge. Human labor and intellectual rights must be honored and respected.1 Recently, Anthropic, one of the most famous US large language model providers, has been in the spotlight for quite some dramas. From Why This Exists of MIT + NO CLAUDE License: On December 18, 2026, Anthropic announced (Expanding our safeguards on AI research) that starting with its next Opus model it will block public users from conducting LLM pretraining research (pretraining data, tokenizers, model architectures, optimizers, a"
+    },
+    {
       "title": "Some caveats when enforcing PQC-hybrid SSH",
       "url": "https://csmantle.top/2026/12/05/some-caveats-when-enforcing-pqc-hybrid-ssh.html",
       "date": "2026-12-05",
