@@ -6,6 +6,12 @@
   },
   "posts": [
     {
+      "title": "用 GPT-Live、IM 与卡片单片机，打造专属于你的 AI Agnet助手",
+      "url": "https://www.intmian.com/archives/cWc1aGVQ",
+      "date": "2026-12-27",
+      "summary": "这篇文章记录我搭建个人本地 AI 助手 Christina 的工程实践：以本地 Codex 订阅为底座，拆出轻量主控与独立上下文专项；用微信 / 飞书长连接解决无公网 IP 的远程接入；最后用一台 M5Stack Cardputer Adv 搭配 GPT-Live，做成放在桌边的全双工语音与键盘终端"
+    },
+    {
       "title": "火星救援：拯救我的微软商店",
       "url": "https://www.intmian.com/archives/iAiG24tV",
       "date": "2026-12-24",
